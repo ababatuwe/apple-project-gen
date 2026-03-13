@@ -1,0 +1,10 @@
+interface:
+  display_name: "Tuist"
+  short_description: "Best practices for Tuist project generation and modular iOS architecture."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.png"
+  brand_color: "#6236FF"
+  default_prompt: "Use $tuist to help configure my Tuist project."
+
+policy:
+  allow_implicit_invocation: true
